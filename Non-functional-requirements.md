@@ -1,4 +1,3 @@
-While it may not be apparent from the code, there are a few key principles behind the visual design of these tools.
 
 ## Time-to-results. 
 The tools should be designed to support a game or discussions. The focus of the tool should be the result, not the marvel of its options. It should be the tool's focus to get results with just a few clicks, with as little effort and time from the user as possible.
